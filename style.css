@@ -1,0 +1,220 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f0f0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  padding: 40px 16px;
+}
+
+.container {
+  width: 100%;
+  max-width: 480px;
+}
+
+h1 {
+  font-size: 2rem;
+  color: #e3350d;
+  text-align: center;
+  margin-bottom: 4px;
+}
+
+.subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 24px;
+}
+
+/* For the search bar */
+.search-bar {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 10px 14px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.search-bar input:focus {
+  border-color: #e3350d;
+}
+
+.search-bar button {
+  padding: 10px 20px;
+  background: #e3350d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.search-bar button:hover {
+  background: #b82a0b;
+}
+
+/* in case of error */
+.error {
+  background: #fde8e4;
+  color: #b82a0b;
+  border: 1px solid #f5c6bc;
+  border-radius: 8px;
+  padding: 12px 16px;
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+/* Pokemon Card */
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.card img {
+  width: 120px;
+  height: 120px;
+  image-rendering: pixelated;
+}
+
+.card h2 {
+  font-size: 1.6rem;
+  text-transform: capitalize;
+  margin-top: 8px;
+  color: #222;
+}
+
+#id-label {
+  color: #999;
+  font-size: 0.9rem;
+  margin-top: 2px;
+}
+
+.section {
+  margin-top: 20px;
+  text-align: left;
+}
+
+.section h3 {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #999;
+  margin-bottom: 8px;
+}
+
+/* Tags (types + abilities) panels */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag {
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: white;
+  text-transform: capitalize;
+}
+
+/* Type colours in relation to pokemon */
+.type-fire     { background: #fd7d24; }
+.type-water    { background: #4592c4; }
+.type-grass    { background: #9bcc50; color: #333; }
+.type-electric { background: #eed535; color: #333; }
+.type-psychic  { background: #f366b9; }
+.type-ice      { background: #51c4e7; color: #333; }
+.type-dragon   { background: #6a6fca; }
+.type-dark     { background: #707070; }
+.type-fairy    { background: #fdb9e9; color: #333; }
+.type-normal   { background: #a4acaf; color: #333; }
+.type-fighting { background: #d56723; }
+.type-flying   { background: #3dc7ef; color: #333; }
+.type-poison   { background: #b97fc9; }
+.type-ground   { background: #f7de3f; color: #333; }
+.type-rock     { background: #a38c21; }
+.type-bug      { background: #729f3f; }
+.type-ghost    { background: #7b62a3; }
+.type-steel    { background: #9eb7b8; color: #333; }
+
+.tag-ability {
+  background: #eee;
+  color: #333;
+  padding: 4px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  text-transform: capitalize;
+}
+
+/* Stats for the pokemon */
+.stat-row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.stat-label {
+  width: 110px;
+  font-size: 0.82rem;
+  color: #666;
+  text-transform: capitalize;
+  flex-shrink: 0;
+}
+
+.stat-bar-bg {
+  flex: 1;
+  height: 8px;
+  background: #eee;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.stat-bar {
+  height: 100%;
+  border-radius: 4px;
+  background: #4caf50;
+  transition: width 0.6s ease;
+}
+
+.stat-value {
+  width: 30px;
+  font-size: 0.82rem;
+  text-align: right;
+  color: #444;
+  font-weight: bold;
+}
+
+/* Two col layout */
+.two-col {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.two-col p {
+  font-size: 1rem;
+  color: #333;
+}
+
+/* Utility */
+.hidden {
+  display: none;
+}

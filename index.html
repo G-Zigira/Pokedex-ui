@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Pokedex Lookup</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h1>Pokédex</h1>
+    <p class="subtitle">Type a Pokémon name to look it up</p>
+
+    <div class="search-bar">
+      <input type="text" id="pokemonInput" placeholder="your fav pokemon" />
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div id="error" class="error hidden"></div>
+
+    <div id="card" class="card hidden">
+      <img id="sprite" src="" alt="Pokémon sprite" />
+      <h2 id="name"></h2>
+      <p id="id-label"></p>
+
+      <div class="section">
+        <h3>Types</h3>
+        <div id="types" class="tags"></div>
+      </div>
+
+      <div class="section">
+        <h3>Stats</h3>
+        <div id="stats"></div>
+      </div>
+
+      <div class="section two-col">
+        <div>
+          <h3>Height</h3>
+          <p id="height"></p>
+        </div>
+        <div>
+          <h3>Weight</h3>
+          <p id="weight"></p>
+        </div>
+      </div>
+
+      <div class="section">
+        <h3>Abilities</h3>
+        <div id="abilities" class="tags"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
