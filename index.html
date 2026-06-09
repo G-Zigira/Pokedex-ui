@@ -3,17 +3,17 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-  <title>Pokedex Lookup</title>
+  <title>Pokédex Lookup</title>
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
   <div class="container">
     <h1>Pokédex</h1>
-    <p class="subtitle">Type a Pokémon name to look it up</p>
+    <p class="subtitle">Type a Pokémon name or click a card below</p>
 
     <div class="search-bar">
-      <input type="text" id="pokemonInput" placeholder="your fav pokemon" />
+      <input type="text" id="pokemonInput" placeholder="e.g. pikachu, charizard..." />
       <button id="searchBtn">Search</button>
     </div>
 
@@ -50,6 +50,9 @@
         <div id="abilities" class="tags"></div>
       </div>
     </div>
+
+    <h2 class="grid-title">Random Pokémon</h2>
+    <div id="pokemon-grid" class="pokemon-grid"></div>
   </div>
 
   <script src="script.js"></script>

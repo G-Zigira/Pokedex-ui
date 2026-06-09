@@ -31,7 +31,7 @@ h1 {
   margin-bottom: 24px;
 }
 
-/* For the search bar */
+/* Search bar */
 .search-bar {
   display: flex;
   gap: 8px;
@@ -67,7 +67,7 @@ h1 {
   background: #b82a0b;
 }
 
-/* in case of error */
+/* Error */
 .error {
   background: #fde8e4;
   color: #b82a0b;
@@ -78,7 +78,7 @@ h1 {
   text-align: center;
 }
 
-/* Pokemon Card */
+/* Card */
 .card {
   background: white;
   border-radius: 12px;
@@ -119,7 +119,7 @@ h1 {
   margin-bottom: 8px;
 }
 
-/* Tags (types + abilities) panels */
+/* Tags (types + abilities) */
 .tags {
   display: flex;
   flex-wrap: wrap;
@@ -135,7 +135,7 @@ h1 {
   text-transform: capitalize;
 }
 
-/* Type colours in relation to pokemon */
+/* Type colours */
 .type-fire     { background: #fd7d24; }
 .type-water    { background: #4592c4; }
 .type-grass    { background: #9bcc50; color: #333; }
@@ -164,7 +164,7 @@ h1 {
   text-transform: capitalize;
 }
 
-/* Stats for the pokemon */
+/* Stats */
 .stat-row {
   display: flex;
   align-items: center;
@@ -217,4 +217,73 @@ h1 {
 /* Utility */
 .hidden {
   display: none;
+}
+
+/* Grid title */
+.grid-title {
+  font-size: 1.1rem;
+  color: #888;
+  margin-top: 40px;
+  margin-bottom: 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+/* Random pokémon grid */
+.pokemon-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(110px, 1fr));
+  gap: 12px;
+  margin-bottom: 40px;
+}
+
+.mini-card {
+  background: white;
+  border-radius: 10px;
+  padding: 12px 8px;
+  text-align: center;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.08);
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.mini-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+.mini-card img {
+  width: 72px;
+  height: 72px;
+  image-rendering: pixelated;
+}
+
+.mini-card .mini-name {
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: capitalize;
+  color: #333;
+  margin-top: 4px;
+}
+
+.mini-card .mini-id {
+  font-size: 0.68rem;
+  color: #aaa;
+}
+
+.mini-card .mini-types {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 3px;
+  margin-top: 5px;
+}
+
+.mini-card .mini-type {
+  font-size: 0.6rem;
+  font-weight: bold;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 10px;
+  text-transform: capitalize;
 }
